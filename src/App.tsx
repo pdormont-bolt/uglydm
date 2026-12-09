@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 16,
+    episode: 'EP.16',
+    brand: 'Pessaire · Prolapsus · Design intime',
+    title: 'Le Pessaire « Compagnon »',
+    hook: "Du tabou à l'autonomie : repenser le pessaire par le design intime.",
+    uglyDiag: "Introduit dans le vagin pour soutenir les organes pelviens en cas de prolapsus, il peut éviter ou retarder une intervention chirurgicale. Pourtant, son usage reste associé à des gestes intimes, à la peur de mal l'insérer, à la difficulté de le retirer et parfois aux pertes, aux odeurs ou à la douleur. Un objet efficace, mais rarement désirable.",
+    whyUgly: "Le pessaire est un dispositif médical presque invisible dans les conversations, mais très présent dans la vie de nombreuses femmes. Introduit dans le vagin pour soutenir les organes pelviens en cas de prolapsus, il peut éviter ou retarder une intervention chirurgicale. Pourtant, son usage reste associé à des gestes intimes, à la peur de mal l'insérer, à la difficulté de le retirer et parfois aux pertes, aux odeurs ou à la douleur. Un objet efficace, mais rarement désirable. Un objet utile, mais encore trop souvent vécu comme une nouvelle contrainte.",
+    revolution: [
+      { label: 'Préhension intuitive et repères tactiles', text: "Un pessaire souple, personnalisable et conçu avec une zone de préhension intuitive, qui permet de l'orienter, de le plier et de le retirer sans tâtonnement. Une texture différenciée guide les doigts et un repère tactile confirme la bonne orientation, sans miroir ni contrôle visuel." },
+      { label: 'Applicateur réutilisable et étui de toilette', text: "Un applicateur réutilisable facilite la pose lorsque la mobilité, la douleur ou la pudeur compliquent le geste. Son étui ressemble à un objet de toilette ordinaire, lavable, discret et réellement transportable. À l'intérieur, un indicateur simple rappelle le nettoyage ou le rendez-vous de suivi, sans transformer l'intimité en tableau de bord anxiogène." },
+      { label: "Le travail de l'invisible", text: "Le design travaille aussi ce que l'on ne voit pas : limiter les frottements, réduire les risques de déplacement, faciliter l'entretien et rendre l'autonomie possible sans culpabiliser celles qui ont besoin d'un accompagnement." },
+    ],
+    verdict: "Le pessaire ne deviendrait pas « joli ». Il deviendrait compréhensible, manipulable et respectueux. Sa beauté serait dans le geste retrouvé : marcher, rire, sortir, travailler, vivre son intimité sans penser en permanence à ce qui maintient son corps. Voilà la métamorphose d'un Ugly DM : transformer un objet associé à la descente, à la gêne et au vieillissement en un outil discret de maintien, de choix et de dignité.",
+    handNote: "Objet associé à la descente et au vieillissement → outil discret de maintien, de choix et de dignité",
+    tags: ['#UglyDM', '#Pessaire', '#Prolapsus', '#SantéDesFemmes', '#DesignIntime', '#Autonomie', '#Dignité'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7524923800115744768',
+    tapeColor: '#7A4A5C',
+    accentHex: '#6B3A4A',
+    rotate: '-rotate-0.5',
+    stampText: 'TABOU',
+    stampColor: '#888',
+    img: '/pessaire-design-intime.jpg',
+    imgCaption: "Pessaire → compagnon intime compréhensible et respectueux",
+    imgRotate: '0.8deg',
+  },
+  {
     id: 14,
     episode: 'EP.15',
     brand: 'Dialyse péritonéale · Bracelet · Soin à domicile',
