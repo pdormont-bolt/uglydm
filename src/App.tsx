@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 17,
+    episode: 'EP.17',
+    brand: 'Neurochirurgie · Drain ventriculaire · Soins critiques',
+    title: 'Le Drain Ventriculaire Externe',
+    hook: "Métamorphose d'un « Ugly DM » pour sauver des vies sans briser le patient.",
+    uglyDiag: "À côté du lit, une tubulure relie la tête à une chambre graduée, un transducteur et plusieurs robinets. La tête devient le centre d'un appareillage visible. Le moindre déplacement ou mauvais réglage peut compromettre le drainage.",
+    whyUgly: "Après une hémorragie cérébrale, une infection, un traumatisme ou une hydrocéphalie aiguë, un cathéter placé dans un ventricule du cerveau évacue le liquide céphalorachidien et permet de surveiller la pression intracrânienne. L'objet est d'une efficacité remarquable. Mais du point de vue du patient, il est aussi lourd, anxiogène et contraignant. Se lever, se tourner, recevoir un proche ou simplement comprendre ce qui se passe nécessite l'intervention constante de l'équipe soignante. Le dispositif rappelle à chaque instant la vulnérabilité du corps. Son potentiel d'Ugly DM est immense.",
+    revolution: [
+      { label: 'Repères visuels doux et fixation ergonomique', text: "Une chambre de drainage dont le niveau est immédiatement compréhensible grâce à un repère visuel doux et non anxiogène. Une fixation ergonomique des tubulures limite les accrocs et les bruits de frottement." },
+      { label: 'Support mobile et interface pour les proches', text: "Un support mobile accompagne le patient plutôt que de le retenir au lit. Une interface destinée aux proches explique simplement ce qui est autorisé, ce qui est interdit et pourquoi." },
+      { label: 'Signaux clairs et personnalisation discrète', text: "Des signaux différencient clairement une alerte critique d'une simple information. Des éléments de personnalisation discrets, choisis avec le patient, font que l'appareil n'est pas entièrement assimilé à la maladie." },
+    ],
+    verdict: "La vraie innovation ne serait pas seulement technologique. Elle serait relationnelle. Faire passer un drain ventriculaire externe du statut de « montage intimidant » à celui d'outil compréhensible, transportable et digne : voilà une métamorphose d'Ugly DM. Parce qu'un dispositif qui prend soin du cerveau devrait aussi prendre soin de l'image que la personne conserve d'elle-même.",
+    handNote: "Du montage intimidant → outil compréhensible, transportable et digne",
+    tags: ['#UglyDM', '#Neurochirurgie', '#DrainVentriculaire', '#SoinsCritiques', '#DesignMedical', '#Dignité'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7527460480731357184',
+    tapeColor: '#5A3A6B',
+    accentHex: '#4A2A5B',
+    rotate: 'rotate-0.5',
+    stampText: 'INTIMIDANT',
+    stampColor: '#888',
+    img: '/drain-ventriculaire-externe.jpg',
+    imgCaption: "Drain ventriculaire externe → outil compréhensible et digne",
+    imgRotate: '-0.8deg',
+  },
+  {
     id: 16,
     episode: 'EP.16',
     brand: 'Pessaire · Prolapsus · Design intime',

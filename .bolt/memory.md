@@ -2,31 +2,31 @@
 
 ## Product intent & audience
 
-- Content site / blog called "Ugly DM" (French-language) showcasing design case studies — likely medical/intimate health design focus (e.g., "Le Pessaire « Compagnon »", EP.16).
-- Each post repurposes LinkedIn content: title, article body (diagnostic, key points, verdict format), image, source link.
+- Content site / blog called "Ugly DM" (French-language) showcasing design case studies at the intersection of design and medical/intimate health — topics so far include the pessary « Compagnon » (EP.16) and the external ventricular drain (EP.17).
+- Each post repurposes LinkedIn content: title, article body (diagnostic initial → numbered points → verdict), image, source link.
 - Audience: French-speaking design/health-innovation professionals.
-- Posts are numbered episodes (EP.16) and listed newest-first on the main page.
+- Posts are numbered episodes (EP.16, EP.17) listed newest-first on the main page.
 
 ## Brand personality & voice
 
-- French editorial tone: professional yet provocative; embraces taboo topics in medical/intimate design.
-- Article structure is a recurring pattern: diagnostic initial → numbered points (e.g., "3 points de révolution") → verdict.
-- Titles use editorial styling like « guillemets » and colons (e.g., "Du tabou à l'autonomie : repenser le pessaire par le design intime").
+- French editorial tone: professional yet provocative; embraces taboo or anxiety-inducing medical topics (intimate health, critical-care devices).
+- Recurring article structure: diagnostic initial → three "points de révolution" → verdict.
+- Titles mix editorial styling (« guillemets », colons) with a "métamorphose"/transformation narrative — intimidating device → humane, dignified design.
 
 ## Visual design & UX direction
 
 - Vite + React single-app; posts live in `App.tsx` as components/sections.
-- Each article card includes: title, episode number, image (downloaded locally), body, and source link to the original LinkedIn post.
-- Tone of presentation suggests a designed, editorial feed rather than plain list (per global design instructions in `.bolt/prompt`).
+- Each article card includes: title, episode number, locally downloaded image, body, and source link to the original LinkedIn post.
+- Designed editorial feed presentation (per global design instructions in `.bolt/prompt`), not a plain list.
 
 ## Decisions, constraints & rationale
 
-- LinkedIn images are fetched by resolving the post's image URL to the real hosted image, then downloaded locally and displayed — this pattern works and should be reused for future posts.
-- Apostrophes in French JSX text must be escaped (`&apos;` or typographic ') to compile.
+- LinkedIn image URLs of the form `urn:li:image:...` are resolved to the real hosted image, downloaded locally, then displayed — confirmed working pattern, reused for EP.17; reuse for future posts.
 - Content sourced from LinkedIn posts; each article credits the source URL.
+- French apostrophes in JSX text must be escaped (`&apos;` or typographic ') to compile.
 
 ## Open questions & assumptions
 
-- Assumed "ugly DM" is the site's recurring post format name; exact branding/positioning of the site name unconfirmed.
-- Assumed newest posts go on top (EP.16 added first); confirm ordering if earlier episodes exist.
-- No persistent backend observed — content appears hardcoded in `App.tsx`; may need data extraction if the post list grows.
+- Exact branding/positioning of the site name "Ugly DM" unconfirmed; assumed it's the recurring format name.
+- Ordering assumption (newest on top) now reinforced by EP.17 added above EP.16; earlier episodes may still exist.
+- No persistent backend — content hardcoded in `App.tsx`; consider data extraction if post list grows further.
