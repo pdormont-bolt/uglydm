@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 19,
+    episode: 'EP.19',
+    brand: 'Gynécologie · Spéculum · Consentement',
+    title: 'Le Spéculum Réinventé',
+    hook: "Quand le design médical réinvente le consentement.",
+    uglyDiag: "Objet emblématique de l'examen intime, il reste associé au froid du métal, à l'inconfort, à la position imposée et à une relation de pouvoir parfois difficile à vivre. Sa fonction est indispensable, mais son expérience utilisateur a trop longtemps été considérée comme secondaire.",
+    whyUgly: "Imaginez un dispositif médical que l'on ne voudrait plus cacher : le spéculum gynécologique. Objet emblématique de l'examen intime, il reste associé au froid du métal, à l'inconfort, à la position imposée et à une relation de pouvoir parfois difficile à vivre. Sa fonction est indispensable, mais son expérience utilisateur a trop longtemps été considérée comme secondaire.",
+    revolution: [
+      { label: 'Un outil de consentement et d\u2019autonomie', text: "Une forme anatomique plus douce, des surfaces tempérées, une insertion contrôlée par la patiente lorsque cela est possible, et une poignée qui permet de comprendre visuellement chaque étape. Un système de verrouillage silencieux remplace le claquement mécanique et un code couleur simple indique la position, l'ouverture et le retrait." },
+      { label: 'Redonner le contrôle à la personne examinée', text: "La véritable innovation ne serait pas de « rendre l'objet joli ». Elle consisterait à redonner du contrôle à la personne examinée : pouvoir demander une pause, visualiser le geste, choisir une taille, participer à l'insertion ou arrêter immédiatement. Le dispositif deviendrait une interface physique entre le soin et le consentement." },
+      { label: 'Couverture amovible et conception partagée', text: "Le spéculum pourrait intégrer une couverture amovible, stérile et personnalisable, afin de réduire la sensation d'exposition sans compromettre la sécurité. Sa conception devrait être menée avec des patientes, des sages-femmes, des gynécologues et des personnes ayant vécu des examens traumatiques." },
+    ],
+    verdict: "Le spéculum est un parfait Ugly DM : historiquement ingrat, techniquement nécessaire, intimement chargé. Sa métamorphose ne passerait pas par le luxe, mais par l'écoute, l'ergonomie et la restitution d'un pouvoir trop souvent confisqué. Un dispositif médical digne ne se contente pas de rendre l'examen possible. Il aide la personne à rester actrice de son propre corps.",
+    handNote: "Objet subi → interface entre le soin et le consentement",
+    tags: ['#UglyDM', '#Spéculum', '#Gynécologie', '#Consentement', '#DesignMedical', '#SantéDesFemmes', '#Dignité'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7532533895859351553',
+    tapeColor: '#8A4A6B',
+    accentHex: '#7A3A5B',
+    rotate: 'rotate-0.5',
+    stampText: 'EXPOSÉE',
+    stampColor: '#888',
+    img: '/speculum-consentement.jpg',
+    imgCaption: "Spéculum → outil de consentement et d'autonomie",
+    imgRotate: '-0.8deg',
+  },
+  {
     id: 18,
     episode: 'EP.18',
     brand: 'Continence · Recueil urinaire · Vêtement médical',
