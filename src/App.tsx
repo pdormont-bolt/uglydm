@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 18,
+    episode: 'EP.18',
+    brand: 'Continence · Recueil urinaire · Vêtement médical',
+    title: 'Le Sac de Recueil Urinaire',
+    hook: "Du dispositif médical stigmatisant au vêtement de dignité.",
+    uglyDiag: "Un objet transparent, souple, bruyant, souvent accroché au lit ou dissimulé sous un vêtement. Il rend visible une fonction intime, rappelle la dépendance et impose parfois à l'utilisateur de réorganiser ses déplacements, ses nuits et ses relations autour d'un réservoir à vider.",
+    whyUgly: "Le sac de recueil des urines pour personnes sondées est un dispositif médical encore largement absent des imaginaires du design. Un objet transparent, souple, bruyant, souvent accroché au lit ou dissimulé sous un vêtement. Il rend visible une fonction intime, rappelle la dépendance et impose parfois à l'utilisateur de réorganiser ses déplacements, ses nuits et ses relations autour d'un réservoir à vider. L'incontinence et les dispositifs de continence sont associés à la honte, à la perte de confiance et à la restriction de la vie sociale.",
+    revolution: [
+      { label: 'Un vêtement médical à habiter, pas une poche à cacher', text: "Une poche souple, silencieuse et anti-odeur, portée près du corps dans une ceinture ou un sous-vêtement technique. Son volume est réparti pour éviter l'effet « poche pleine », tandis qu'une jauge tactile permet de connaître le niveau sans regarder." },
+      { label: 'Raccordements manipulables d\u2019une seule main', text: "Les raccords sont orientables d'une seule main, avec un code tactile pour faciliter leur manipulation par une personne ayant peu de force ou de dextérité. La vidange se fait dans un contenant discret, sans avoir à exposer l'ensemble du système." },
+      { label: 'Enveloppes extérieures au choix', text: "Plusieurs enveloppes extérieures : neutre, colorée, texturée ou personnalisable. Non pour maquiller la maladie, mais pour redonner un choix là où le patient n'en a souvent plus." },
+    ],
+    verdict: "L'innovation ne serait donc pas seulement dans le matériau ou la miniaturisation. Elle résiderait dans l'interface physique : sentir, comprendre, manipuler et porter son dispositif sans assistance systématique. Cet Ugly DM ne chercherait pas à faire oublier la sonde. Il chercherait à faire oublier que la sonde décide de la manière dont on se tient, dont on sort, dont on s'habille et dont on se voit. La vraie métamorphose ne serait pas de rendre le médical invisible. Ce serait de rendre le choix à nouveau visible.",
+    handNote: "Poche à cacher → vêtement de dignité à habiter",
+    tags: ['#UglyDM', '#Continence', '#RecueilUrinaire', '#Incontinence', '#DesignEmpathique', '#Dignité', '#Autonomie'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7529997202463752192',
+    tapeColor: '#3A5C7A',
+    accentHex: '#2A4A6B',
+    rotate: '-rotate-0.5',
+    stampText: 'STIGMATISANT',
+    stampColor: '#888',
+    img: '/sac-recueil-urinaire.jpg',
+    imgCaption: "Sac de recueil urinaire → vêtement médical de dignité",
+    imgRotate: '0.8deg',
+  },
+  {
     id: 17,
     episode: 'EP.17',
     brand: 'Neurochirurgie · Drain ventriculaire · Soins critiques',
