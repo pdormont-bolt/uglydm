@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 20,
+    episode: 'EP.20',
+    brand: 'Laryngectomie · Communication · Affirmation de soi',
+    title: 'VoxSkin',
+    hook: "Quand le dispositif médical post-laryngectomie devient un accessoire d'affirmation de soi.",
+    uglyDiag: "Après une laryngectomie, parler peut devenir un parcours semé d'obstacles : électrolarynx métallique, voix robotisée, vibrations audibles, regards insistants. L'objet permet de communiquer, mais il rappelle aussi, à chaque phrase, une maladie, une chirurgie et une perte d'identité.",
+    whyUgly: "Après une laryngectomie, parler peut devenir un parcours semé d'obstacles : électrolarynx métallique, voix robotisée, vibrations audibles, regards insistants. L'objet permet de communiquer, mais il rappelle aussi, à chaque phrase, une maladie, une chirurgie et une perte d'identité. Son apparence est souvent celle d'un petit appareil technique à tenir contre le cou. Sa fonction est essentielle. Son expérience, elle, peut être profondément déstabilisante.",
+    revolution: [
+      { label: 'Une seconde voix, pas un marqueur médical', text: "Un module léger, posé au niveau du cou, capte les vibrations musculaires et les transforme en parole intelligible. Une interface tactile permet de choisir son mode d'expression : voix naturelle, voix grave, voix claire, voix personnalisée. L'utilisateur règle le volume sans attirer l'attention, grâce à un retour haptique plutôt qu'à des bips." },
+      { label: 'Porté comme un accessoire assumé', text: "Le design ne cherche pas à dissimuler l'objet à tout prix. Il peut être porté comme un accessoire assumé : pendentif, broche, élément textile ou pièce graphique. Différentes coques, matières et finitions permettent de l'accorder à une tenue, à une personnalité, à une humeur." },
+      { label: 'Modes conversation, confidentialité et urgence', text: "Un mode « conversation » signale discrètement quand le dispositif est prêt à écouter. Un mode « confidentialité » désactive la sortie vocale et affiche le message sur le téléphone d'un interlocuteur. Un bouton d'urgence permet de communiquer rapidement une phrase préenregistrée, sans devoir expliquer sa situation." },
+    ],
+    verdict: "Retrouver une voix, ce n'est pas uniquement produire des sons. C'est pouvoir plaisanter, interrompre, séduire, travailler, commander un café ou dire « je t'aime » sans transformer chaque échange en démonstration médicale. VoxSkin fait de cette interface visible non pas la preuve d'une perte, mais le support d'une présence retrouvée. Un Ugly DM, parce qu'il part d'un objet lourd de stigmates. Un beau dispositif, parce qu'il rend à l'utilisateur le choix de sa voix.",
+    handNote: "Preuve d'une perte → support d'une présence retrouvée",
+    tags: ['#UglyDM', '#VoxSkin', '#Laryngectomie', '#Communication', '#DesignEmpathique', '#AffirmationDeSoi', '#Autonomie'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7535070621379194880',
+    tapeColor: '#6B5A3A',
+    accentHex: '#5B4A2A',
+    rotate: '-rotate-0.5',
+    stampText: 'ROBOTISÉ',
+    stampColor: '#888',
+    img: '/voxskin-laryngectomie.jpg',
+    imgCaption: "Électrolarynx → VoxSkin, accessoire d'affirmation de soi",
+    imgRotate: '0.8deg',
+  },
+  {
     id: 19,
     episode: 'EP.19',
     brand: 'Gynécologie · Spéculum · Consentement',
