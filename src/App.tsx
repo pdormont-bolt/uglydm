@@ -82,6 +82,32 @@ function Heartbeat({ className = '', style }: SvgProps) {
 
 const articles = [
   {
+    id: 21,
+    episode: 'EP.21',
+    brand: 'Mobilité · Lève-personne · Design de la dépendance',
+    title: "Du Lève-personne à l'Extension de Soi",
+    hook: "Repenser le design de la dépendance.",
+    uglyDiag: "Sa structure métallique, ses roulettes, ses sangles et ses alarmes évoquent immédiatement l'hôpital, la perte de mobilité et le regard des autres. Être déplacé par une machine peut donner le sentiment de ne plus habiter son propre corps.",
+    whyUgly: "Le lève-personne mobile est un Ugly DM presque parfait. Sa structure métallique, ses roulettes, ses sangles et ses alarmes évoquent immédiatement l'hôpital, la perte de mobilité et le regard des autres. Pourtant, il constitue souvent la condition concrète pour se lever, accéder aux toilettes, prendre une douche ou retrouver son lit sans mobiliser plusieurs aidants. Le problème n'est pas seulement technique. Il est aussi émotionnel : être déplacé par une machine peut donner le sentiment de ne plus habiter son propre corps.",
+    revolution: [
+      { label: 'Une extension de l\u2019utilisateur, pas un engin de manutention', text: "Une base plus compacte, qui se glisse sous les meubles. Des poignées réglables selon la taille et la force de la personne. Des sangles textiles respirantes, lavables, silencieuses et proposées dans plusieurs textures. Un système de fixation impossible à inverser par erreur, identifiable au toucher. Des commandes simples, utilisables d'une seule main, avec un retour haptique plutôt qu'une succession de bips anxiogènes." },
+      { label: 'Retirer sa charge de honte, pas déguiser le dispositif', text: "Le design travaille la présence de l'objet : une silhouette moins industrielle, des surfaces chaudes au toucher, des couleurs choisies avec les utilisateurs et non imposées par le vocabulaire hospitalier." },
+      { label: 'Rester acteur de chaque transfert', text: "L'interface parle en actions humaines : « se lever », « s'asseoir », « pause », « retour ». Une lumière discrète indique la zone de sécurité sans transformer chaque transfert en scène publique. Un mode silencieux permet les déplacements nocturnes, dans le respect du sommeil et de l'intimité. La personne choisit la vitesse, confirme la position, déclenche l'arrêt : elle garde la main." },
+    ],
+    verdict: "La véritable innovation serait peut-être ailleurs : redonner à la personne un rôle actif dans chaque étape du transfert. Un Ugly DM ne cherche pas à rendre la dépendance invisible. Il la rend plus habitable. Parce qu'un dispositif médical digne ne se contente pas de déplacer un corps. Il protège une personne, son rythme, son intimité et sa capacité à décider.",
+    handNote: "Engin de manutention → extension de soi",
+    tags: ['#UglyDM', '#LèvePersonne', '#Mobilité', '#Dépendance', '#DesignEmpathique', '#Dignité', '#Autonomie'],
+    url: 'https://www.linkedin.com/feed/update/urn:li:share:7537607353454751745',
+    tapeColor: '#4A5C3A',
+    accentHex: '#3A4C2A',
+    rotate: 'rotate-0.5',
+    stampText: 'MANUTENTION',
+    stampColor: '#888',
+    img: '/leve-personne-extension.jpg',
+    imgCaption: "Lève-personne → extension de soi",
+    imgRotate: '-0.8deg',
+  },
+  {
     id: 20,
     episode: 'EP.20',
     brand: 'Laryngectomie · Communication · Affirmation de soi',
